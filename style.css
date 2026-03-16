@@ -1983,3 +1983,15 @@ body {
     opacity: 1;
   }
 }
+.birthday-message {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: #ff69b4; /* rosa brillante */
+  font-family: 'Arial', sans-serif;
+  text-shadow: 2px 2px 8px #000;
+  z-index: 9999;
+  pointer-events: none; /* para que no interfiera con los clicks */
+}
